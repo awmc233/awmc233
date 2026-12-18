@@ -1,4 +1,4 @@
-## Hi there 👋
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Microsoft+YaHei&weight=600&size=50&pause=1000&center=true&width=435&lines=%E8%87%AA%E7%94%B1%E5%A6%82%E9%A3%8E++Free+As+Wind)](https://git.io/typing-svg)
 
 <!--
 **awmc233/awmc233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
